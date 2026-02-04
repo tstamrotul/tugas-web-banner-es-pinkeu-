@@ -1,0 +1,49 @@
+main-navbar {
+  background-color: rgb(15, 73, 120); 
+}
+
+.navbar-brand,
+.nav-link {
+  color: black ;
+}
+
+.banner {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("bg\ pinkeu1.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+}
+
+.banner-content {
+  text-align: center;
+}
+
+.main-color{
+  background-color: rgb(192, 55, 153);
+}
+
+.icon-service{
+  width:90px;
+  height:90px;
+  border:solid #fff 2px;
+  border-radius:50%;
+  color:#ffff;
+}
+
+.hovered-card{
+  transition: transform 0.3s ease;
+}
+
+.hovered-card:hover {
+  transform: translateY(-10px);
+}
+
+.icon-service i {
+  color: #fff;
+  font-size: 40px;
+}
